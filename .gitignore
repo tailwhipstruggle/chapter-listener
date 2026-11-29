@@ -1,0 +1,7 @@
+# Only reviewed source and documentation are eligible for normal git add.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/serve.py
+!/listener.js
